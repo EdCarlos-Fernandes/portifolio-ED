@@ -1,35 +1,23 @@
-# Documentação do Código
+# Meu primeiro portfólio
 
-O código fornecido é responsável por renderizar uma lista de projetos em uma página web. Ele usa JavaScript para manipular o DOM e criar os elementos HTML dinamicamente com base em um array de objetos de projeto.
+O portfólio que veio antes do atual. A página de projetos é montada pelo JavaScript a partir de uma lista de objetos, a mesma ideia que uso hoje no [devfernandes.com.br](https://devfernandes.com.br).
 
-## Estrutura do Projeto
+**Teste online:** [devfernandes.com.br/projetos/portfolioAntigo/](https://devfernandes.com.br/projetos/portfolioAntigo/)
 
-O projeto é organizado da seguinte maneira:
+![Tela do projeto](docs/tela.webp)
 
-- `projetos.html`: Arquivo HTML principal que contém a estrutura básica da página.
-- `projetos.css`e `projetos--cards.css`: Arquivos CSS que define os estilos para a página.
-- `projetos.js`: Arquivo JavaScript que manipula o DOM e renderiza os projetos na página.
-- `IMGS/`: Pasta que contém as imagens dos projetos.
+## Funcionalidades
 
-## Uso
+- Página inicial com apresentação sobre uma imagem de fundo.
+- Cabeçalho criado por JavaScript, com menu hambúrguer no celular e no tablet.
+- Página de projetos montada a partir de um array de objetos, com uma função construtora para cada cartão.
 
-Para utilizar o código, siga estas etapas:
+## Tecnologias
 
-1. Faça o download de todos os arquivos mencionados acima.
-2. Abra o arquivo `projetos.html` em um navegador da web.
-3. Você verá a lista de projetos sendo renderizada na página.
+HTML, CSS e JavaScript (módulos ES e manipulação do DOM).
 
-## Personalização dos Projetos
+## Como rodar
 
-Se você deseja adicionar, remover ou modificar os projetos exibidos, siga estas instruções:
+Baixe o repositório e abra o `index.html` no navegador. Se algum recurso não carregar, sirva a pasta com um servidor simples, por exemplo `python -m http.server`, e acesse `http://localhost:8000`.
 
-1. Abra o arquivo `projetosConstructor.js` em um editor de código.
-2. Localize o array `trabalhos` na parte superior do arquivo.
-3. Adicione, remova ou modifique os objetos de projeto dentro do array de acordo com suas necessidades.
-4. Salve as alterações e atualize a página no navegador para ver as modificações refletidas.
-
-
-
-## Licença
-
-Este projeto está licenciado sob a Licença MIT. Consulte o arquivo LICENSE para obter mais informações.
+Faz parte do meu portfólio: [devfernandes.com.br](https://devfernandes.com.br/#projetos).
